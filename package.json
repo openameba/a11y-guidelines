@@ -15,7 +15,7 @@
     "@openameba/textlint-rule-preset-ameba": "0.5.1",
     "autoprefixer": "10.7.0",
     "bin-wrapper": "4.1.0",
-    "cpx2": "9.0.3",
+    "cpx2": "9.1.0",
     "cssnano": "9.9.0",
     "fixpack": "4.0.0",
     "husky": "9.1.7",
