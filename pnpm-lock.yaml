@@ -243,6 +243,9 @@ importers:
       postcss-custom-properties:
         specifier: 15.0.5
         version: 15.0.5(postcss@8.5.34)
+      postcss-discard-comments:
+        specifier: 9.0.8
+        version: 9.0.8(postcss@8.5.34)
       postcss-import:
         specifier: 17.0.1
         version: 17.0.1(postcss@8.5.34)
@@ -810,6 +813,12 @@ packages:
   cross-spawn@7.1.2:
     resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
+
+  cssnano-utils@9.0.0:
+    resolution: {integrity: sha512-HIdFG2S06bygEl6+bZYPvA0/UyoYseXR/RpcvvwyE2NxWBbkZ70y9uRnvFwlQ4ztSlIeBqQBcwOMQG6DVrRHuA==}
+    engines: {node: ^22.22.3 || ^24.15.0 || >=26.0}
+    peerDependencies:
+      postcss: ^8.5.29
 
   cssnano@10.0.0:
     resolution: {integrity: sha512-Ic7KNIMa4syYihwK6OwjdTuqi/XuYUMHeOi1rwFT40wkPhlQ6XOPc3rGcooGdinq0eJIKZh1YSmt5mCySs9wQg==}
@@ -1991,6 +2000,12 @@ packages:
     engines: {node: '>=20.19.0'}
     peerDependencies:
       postcss: ^8.4
+
+  postcss-discard-comments@9.0.8:
+    resolution: {integrity: sha512-YaHPbph+EYK2TXx1UieOtLKpBecoQE+wQmrlz6ob+OWaRwabniUJ1ugkTvHxX43inPsd1iEeJ2qxLaHJFte84Q==}
+    engines: {node: ^22.22.3 || ^24.15.0 || >=26.0}
+    peerDependencies:
+      postcss: ^8.5.29
 
   postcss-import@17.0.1:
     resolution: {integrity: sha512-lthLZRa+sMc/xo+lG7TMUvOviwP9ngR0VULnvfXTyOE3JIc0mFrbjcubI6Jx52X+B3IKt9yfp6wwVWE768JezA==}
@@ -3505,6 +3520,11 @@ snapshots:
       shebang-command: 2.0.0
       which: 2.0.2
 
+  cssnano-utils@9.0.0(postcss@8.5.34):
+    dependencies:
+      '@csstools/css-tokenizer': 4.0.3
+      postcss: 8.5.34
+
   cssnano@10.0.0(postcss@8.5.34):
     dependencies:
       '@colordx/core': 7.5.0
@@ -4723,6 +4743,12 @@ snapshots:
       '@csstools/utilities': 3.0.0(postcss@8.5.34)
       postcss: 8.5.34
       postcss-value-parser: 4.2.0
+
+  postcss-discard-comments@9.0.8(postcss@8.5.34):
+    dependencies:
+      '@csstools/css-tokenizer': 4.0.3
+      cssnano-utils: 9.0.0(postcss@8.5.34)
+      postcss: 8.5.34
 
   postcss-import@17.0.1(postcss@8.5.34):
     dependencies:
