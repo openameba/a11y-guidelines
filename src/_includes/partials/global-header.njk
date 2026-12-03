@@ -1,4 +1,4 @@
-<!-- 固定グローバルヘッダー: スクロールで大きいヘッダーが画面外に出たときにのみ現れる
+{# 固定グローバルヘッダー: スクロールで大きいヘッダーが画面外に出たときにのみ現れる
 (出現制御は common/global-header.css の scroll-driven animations。
 非対応ブラウザでは visibility: hidden のままでフォーカスも当たらない)。
 header 要素にしない: header.Header と banner ランドマークが重複するため div。
@@ -6,7 +6,7 @@ header 要素にしない: header.Header と banner ランドマークが重複�
 ロゴは縮小時に ® が潰れるため、全アセットから ® を除去済み(通常ロゴを 62×20 で使用)。
 モバイル(<800px)はナビをハンバーガー+モーダルメニュー(dialog)に格納。
 ボタンは JS が初期化時に hidden を外す(JS 無効環境では出さない)。
-モーダル中は背景のバーが inert になるため、閉じるボタンは dialog 内のヘッダー行に置く -->
+モーダル中は背景のバーが inert になるため、閉じるボタンは dialog 内のヘッダー行に置く #}
 <div class="GlobalHeader">
   <a class="GlobalHeader__Lockup" href="/">
     <img src="/img/logo-ameba.svg" class="GlobalHeader__Logo Theme--light" alt="Ameba" width="62" height="20" />

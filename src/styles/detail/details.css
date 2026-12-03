@@ -20,18 +20,25 @@ details + details {
 
 /*
  * 開閉アニメーション: ::details-content 対応ブラウザのみ高さがアニメーションし、
- * 非対応では従来どおり瞬時に開閉。動きは 2.3.3 に配慮して prefers-reduced-motion で無効化
+ * 非対応では従来どおり瞬時に開閉。動きは 2.3.3 に配慮して prefers-reduced-motion で無効化。
+ * 中身の余白も高さと一緒に遷移させる(details[open] 側だけに置くと、閉じた瞬間に
+ * open 属性が外れて余白だけ先に消え、縮んでいる途中の中身が枠に張り付くため)。
+ * 左右・下端は ::details-content の padding、summary との間隔は summary の margin が持つ
+ * (先頭の pre などの margin と相殺させ、開いたときの見た目を従来と揃えるため)
  */
 details::details-content {
   block-size: 0;
   overflow-y: clip;
+  padding: 0 var(--space-4);
   transition:
     content-visibility 0.3s allow-discrete,
-    block-size 0.3s ease-out;
+    block-size 0.3s ease-out,
+    padding-block-end 0.3s ease-out;
 }
 
 details[open]::details-content {
   block-size: auto;
+  padding-block-end: var(--space-2);
 }
 
 summary {
@@ -82,6 +89,23 @@ details[open] > summary {
   border-bottom-right-radius: 0;
 }
 
+/* ::details-content 対応ブラウザでは左右・下端の余白を ::details-content が持つため、
+   上の details 本体の余白と summary の負マージンを外し、summary 下の間隔を遷移させる
+   (非対応ブラウザでは上の余白がそのまま効く) */
+@supports selector(::details-content) {
+  details[open] {
+    padding: 0;
+  }
+
+  summary {
+    transition: margin-block-end 0.3s ease-out;
+  }
+
+  details[open] > summary {
+    margin: 0 0 var(--space-2);
+  }
+}
+
 /* 開閉状態のアイコン(+/-): マーカーに追加の視覚手がかり(1.4.1) */
 summary::after {
   background: var(--color-object-low-emphasis);
@@ -109,7 +133,8 @@ details[open] > summary::after {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  details::details-content {
+  details::details-content,
+  summary {
     transition: none;
   }
 
