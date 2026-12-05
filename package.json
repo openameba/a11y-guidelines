@@ -13,7 +13,7 @@
   "devDependencies": {
     "@11ty/eleventy": "3.1.8",
     "@openameba/textlint-rule-preset-ameba": "0.5.1",
-    "autoprefixer": "10.7.0",
+    "autoprefixer": "10.7.1",
     "bin-wrapper": "4.1.0",
     "cpx2": "9.1.0",
     "cssnano": "10.0.0",
