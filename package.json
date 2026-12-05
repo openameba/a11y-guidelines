@@ -19,7 +19,7 @@
     "cssnano": "10.0.0",
     "fixpack": "4.0.0",
     "husky": "9.1.7",
-    "lint-staged": "17.6.2",
+    "lint-staged": "17.6.3",
     "markdown-it": "15.0.3",
     "markdown-it-anchor": "10.1.0",
     "npm-run-all2": "9.1.0",
