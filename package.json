@@ -34,7 +34,7 @@
     "textlint-rule-prh": "6.1.1"
   },
   "engines": {
-    "node": "26.13.1"
+    "node": "26.14.0"
   },
   "keywords": [
     "accessibility"
