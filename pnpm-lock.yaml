@@ -250,8 +250,8 @@ importers:
         specifier: 17.0.1
         version: 17.0.1(postcss@8.5.34)
       prettier:
-        specifier: 3.10.1
-        version: 3.10.1
+        specifier: 3.10.2
+        version: 3.10.2
       textlint:
         specifier: 16.1.4
         version: 16.1.4(supports-color@7.2.0)
@@ -2070,8 +2070,8 @@ packages:
     resolution: {integrity: sha512-ravE6m9Atw9Z/jjttRUZ+clIXogdghyZAuWJ3qEzjT+jI/dL1ifAqhZeC5VHzQp1MSt1+jxKkFNemj/iO7tVUA==}
     engines: {node: '>=4'}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -4799,7 +4799,7 @@ snapshots:
 
   prepend-http@2.0.0: {}
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   pretty-hrtime@1.0.3: {}
 
