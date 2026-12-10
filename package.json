@@ -27,7 +27,7 @@
     "postcss-custom-properties": "15.0.5",
     "postcss-discard-comments": "9.0.8",
     "postcss-import": "17.0.1",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "textlint": "16.1.4",
     "textlint-filter-rule-allowlist": "4.0.0",
     "textlint-rule-preset-japanese": "10.1.0",
