@@ -217,8 +217,8 @@ importers:
         specifier: 9.1.1
         version: 9.1.1
       cssnano:
-        specifier: 10.1.1
-        version: 10.1.1(postcss@8.5.35)
+        specifier: 10.2.0
+        version: 10.2.0(postcss@8.5.35)
       fixpack:
         specifier: 4.0.0
         version: 4.0.0
@@ -824,11 +824,11 @@ packages:
     peerDependencies:
       postcss: ^8.5.29
 
-  cssnano@10.1.1:
-    resolution: {integrity: sha512-zYenkTu+/EP6oYn48ysClhPMxBRBTgyUqUS7kVLdnFVFDNDJAg7FyYKoRfdqobK+j0TVe19juq61CgtUfO2uXw==}
+  cssnano@10.2.0:
+    resolution: {integrity: sha512-iQ8qnfSw30+Yc1hVCgLHw90YFozZD9AQ4DsoIBhcPP94senvwNeBaBv2XcXytnlymE3h3ndUDP+jSI5r1VSVTw==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0}
     peerDependencies:
-      postcss: ^8.5.34
+      postcss: ^8.5.35
 
   data-view-buffer@1.0.2:
     resolution: {integrity: sha512-EmKO5V3OLXh1rtK2wgXRansaK1/mtVdTUEiEI0W8RkvgT05kfxaH29PliLnpLP73yYO6142Q72QNa8Wx/A5CqQ==}
@@ -3538,7 +3538,7 @@ snapshots:
       '@csstools/css-tokenizer': 4.0.3
       postcss: 8.5.35
 
-  cssnano@10.1.1(postcss@8.5.35):
+  cssnano@10.2.0(postcss@8.5.35):
     dependencies:
       '@colordx/core': 7.6.0
       '@csstools/css-tokenizer': 4.0.3
