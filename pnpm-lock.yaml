@@ -229,11 +229,11 @@ importers:
         specifier: 17.7.1
         version: 17.7.1
       markdown-it:
-        specifier: 15.2.0
-        version: 15.2.0
+        specifier: 15.2.1
+        version: 15.2.1
       markdown-it-anchor:
         specifier: 10.1.0
-        version: 10.1.0(markdown-it@15.2.0)
+        version: 10.1.0(markdown-it@15.2.1)
       npm-run-all2:
         specifier: 9.1.0
         version: 9.1.0
@@ -1726,8 +1726,8 @@ packages:
     resolution: {integrity: sha512-vUEFS8bf/dNIJm63whqq0fMbyOBtNkzyaph7AGs3TD5Mv7NHxWNw6FnG7lpHozWUVlG4gHKnZSI9ldUPDaDPHw==}
     hasBin: true
 
-  markdown-it@15.2.0:
-    resolution: {integrity: sha512-VNZbudCJJe79woBxhGjMtsUuJ3tyh+G7hG0HQRv5QpXx0CgoprqUuGsgeFPF5SjDe1IREN5OchFqx9YWVLk3NQ==}
+  markdown-it@15.2.1:
+    resolution: {integrity: sha512-PCYTS+RkUhupN3irJZ6xM2abuE0cBdG+Ppyxf+UTOd6t5m4zCS+iBcy2tkOSPmSxcpYRR7VvdIKP1HIf23GbrQ==}
     hasBin: true
 
   match-index@1.0.4:
@@ -4483,9 +4483,9 @@ snapshots:
     dependencies:
       pify: 3.0.0
 
-  markdown-it-anchor@10.1.0(markdown-it@15.2.0):
+  markdown-it-anchor@10.1.0(markdown-it@15.2.1):
     dependencies:
-      markdown-it: 15.2.0
+      markdown-it: 15.2.1
 
   markdown-it@14.3.4:
     dependencies:
@@ -4496,7 +4496,7 @@ snapshots:
       punycode.js: 2.3.1
       uc.micro: 2.1.0
 
-  markdown-it@15.2.0:
+  markdown-it@15.2.1:
     dependencies:
       argparse: 3.0.5
       entities: 8.1.0
