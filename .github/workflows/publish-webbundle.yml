@@ -58,7 +58,7 @@ jobs:
       id: generate-release-id
       run: |
         d=`date +%Y%m%d%H%M%S`
-        echo "::set-output name=release_id::$d"
+        echo "release_id=$d" >> "$GITHUB_OUTPUT"
 
     - name: Create Release
       id: create-release
